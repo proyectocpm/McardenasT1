@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CardenasS1.Views.Vhome"
+             Title="Vhome">
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="12">
+
+            <Label Text="FASE GRADO UISRAEL"
+               FontSize="28"
+               FontAttributes="Bold"
+               TextColor="red"
+               HorizontalOptions="Center" />
+
+            <Label Text="Formulario de registro"
+               FontSize="16"
+               HorizontalOptions="Center" />
+
+            <Entry x:Name="txtCedula"
+               Placeholder="Número de cédula"
+               Keyboard="Numeric" />
+
+            <Entry x:Name="txtApellidoPaterno"
+               Placeholder="Apellido paterno" />
+
+            <Entry x:Name="txtApellidoMaterno"
+               Placeholder="Apellido materno" />
+
+            <Entry x:Name="txtNombres"
+               Placeholder="Nombres completos" />
+
+            <Entry x:Name="txtTelefono"
+               Placeholder="Teléfono personal"
+               Keyboard="Numeric" />
+
+            <Entry x:Name="txtCorreo"
+               Placeholder="Correo personal"
+               Keyboard="Email" />
+
+            <Entry x:Name="txtConfirmarCorreo"
+               Placeholder="Confirmar correo"
+               Keyboard="Email" />
+
+            <Picker x:Name="pickerCarrera"
+                Title="Seleccione carrera">
+                <Picker.Items>
+                    <x:String>Sistemas</x:String>
+                    <x:String>Administración</x:String>
+                    <x:String>Contabilidad</x:String>
+                    <x:String>Educación</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Picker x:Name="pickerModalidad"
+                Title="Seleccione modalidad">
+                <Picker.Items>
+                    <x:String>Presencial</x:String>
+                    <x:String>Online</x:String>
+                    <x:String>Semipresencial</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Picker x:Name="pickerCampus"
+                Title="Seleccione campus">
+                <Picker.Items>
+                    <x:String>Quito</x:String>
+                    <x:String>Guayaquil</x:String>
+                    <x:String>Cuenca</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Button Text="Enviar Inscripción"
+                Clicked="BtnEnviar_Clicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
